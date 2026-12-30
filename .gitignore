@@ -1,0 +1,14 @@
+.DS_Store
+**/.DS_Store
+*.o
+*.obj
+*.out
+*.exe
+*.class
+.vscode/
+.idea/
+*.iml
+build/
+cmake-build-*/
+Debug/
+Release/
